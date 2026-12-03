@@ -7,7 +7,7 @@ RUN pip install uv
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozend --no-dev --no-install-pyproject
 
-COPY ..
+COPY . .
 
 ENV PATH="/app/.venv/bin:$PATH"
 
